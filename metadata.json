@@ -1,0 +1,6 @@
+{
+  "name": "DISNEY WORLD",
+  "description": "A modern boutique store for Disney World character plush toys, princess dolls, and collector gift sets featuring Mickey Mouse, Frozen, Rapunzel, Cinderella, Winnie the Pooh, and friends.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
